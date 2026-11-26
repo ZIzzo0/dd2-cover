@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
 
+
+from cover.parse import parse_file
+# connecting parse.py with run.py
+
 import sys
 
 def main(argv):
@@ -10,6 +14,8 @@ def main(argv):
 
     if cmd == "map":
 
+        tree = parse_file(path)
+        print(tree, file=sys.stderr) # for debugging, to be removed latter
         sys.exit("map: not implemented yet")
 
     elif cmd == "delay":
