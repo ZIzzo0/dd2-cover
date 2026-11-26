@@ -73,7 +73,7 @@ def match(p, sig, nodes, bind=None):
 
 def matches_at(node, nodes):
 
-    # "Take one node of the circuit and the nodes dictionary,
+    # Take one node of the circuit and the nodes dictionary,
     # and find every library cell that fits there."
 
     found = []
