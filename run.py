@@ -4,6 +4,9 @@
 from cover.parse import parse_file
 # connecting parse.py with run.py
 
+from cover.area import solve_area
+
+
 import sys
 
 def main(argv):
@@ -14,9 +17,14 @@ def main(argv):
 
     if cmd == "map":
 
-        tree = parse_file(path)
-        print(tree, file=sys.stderr) # for debugging, to be removed latter
-        sys.exit("map: not implemented yet")
+
+        nodes, arrival, inputs, root = parse_file(path)
+        total, sig, lines = solve_area(nodes, root)
+        print(f"AREA {total}")
+        for line in sorted(f"{cell} {node}" for cell, node in lines): print(line)
+        
+
+        
 
     elif cmd == "delay":
 
