@@ -6,6 +6,8 @@ from cover.parse import parse_file
 
 from cover.area import solve_area
 
+from cover.delay import solve_delay
+
 
 import sys
 
@@ -28,7 +30,12 @@ def main(argv):
 
     elif cmd == "delay":
 
-        sys.exit("delay: not implemented yet")
+        nodes, arrival, inputs, root = parse_file(path)
+        d, (total, sig, lines) = solve_delay(nodes, root, arrival)
+        print(f"DELAY {d}")
+        print(f"AREA {total}")
+        for line in sorted(f"{cell} {node}" for cell, node in lines):
+             print(line)
 
     elif cmd == "draw":
 
