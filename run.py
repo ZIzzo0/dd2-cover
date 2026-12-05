@@ -8,6 +8,7 @@ from cover.area import solve_area
 
 from cover.delay import solve_delay
 
+from cover.draw import draw_svg
 
 import sys
 
@@ -39,7 +40,7 @@ def main(argv):
 
     elif cmd == "draw":
 
-        sys.exit("draw: not implemented yet")
+        print(draw_svg(argv[1], argv[2]))
 
     else:
         sys.exit(f"unknown command {cmd}")
