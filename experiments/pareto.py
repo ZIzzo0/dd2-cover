@@ -5,7 +5,7 @@ from cover.match import matches_at
 from cover.area import post_order
 
 FILES = sorted(glob.glob("/Users/ziadtaher/option5_cover/tests/cover/visible/*.txt"))
-
+FILES = sorted(glob.glob("/Users/ziadtaher/option5_cover/tests/cover/visible/*.txt")) + sorted(glob.glob("tests/cover/hidden/*.txt"))
 
 # ---- Step 2 + 3: the timing DP, returning the whole table ----------------
 

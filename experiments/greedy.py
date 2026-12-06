@@ -6,7 +6,7 @@ from cover.area import solve_area
 from cover.library import LIBRARY
 
 FILES = sorted(glob.glob("/Users/ziadtaher/option5_cover/tests/cover/visible/*.txt"))
-
+FILES = sorted(glob.glob("/Users/ziadtaher/option5_cover/tests/cover/visible/*.txt")) + sorted(glob.glob("tests/cover/hidden/*.txt"))
 
 # ---- Part 2: count the gates in a pattern --------------------------------
 
